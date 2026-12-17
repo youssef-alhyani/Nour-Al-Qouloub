@@ -6,8 +6,8 @@
 <hr/>
 
 تطبيق مصحف إلكتروني خفيف الوزن يدعم العمل أونلاين وأوفلاين (عربي / RTL)، يدعم روايتَي **ورش** و**حفص**. تصفّح القرآن الكريم بالسور أو الأجزاء أو الصفحات، واستمع إلى التلاوة آية بآية مع تحكم كامل في التشغيل.
-> 🌐 **الموقع المباشر:** [youssef-alhyan.github.io/sakina](https://youssef-alhyan.github.io/sakina/)
-> 📦 **تطبيق أندرويد (APK):** [تنزيل التطبيق](https://github.com/youssef-alhyan/sakina/releases/download/v1.0.0/app-debug.apk)
+> 🌐 **الموقع المباشر:** [youssef-alhyan.github.io/Nour Al Qouloub](https://youssef-alhyan.github.io/Nour Al Qouloub/)
+> 📦 **تطبيق أندرويد (APK):** [تنزيل التطبيق](https://github.com/youssef-alhyan/Nour Al Qouloub/releases/download/v1.0.0/app-debug.apk)
 ---
 
 🌐 [English](./README.md) | **العربية**
@@ -39,8 +39,8 @@
 ## تشغيل التطبيق
 
 يمكنك استخدام التطبيق بثلاث طرق:
-> 🌐 **الموقع المباشر:** [youssef-alhyan.github.io/sakina](https://youssef-alhyan.github.io/sakina/)
-> 📦 **تطبيق أندرويد (APK):** [تنزيل التطبيق](https://github.com/youssef-alhyan/sakina/releases/download/v1.0.0/app-debug.apk)_.
+> 🌐 **الموقع المباشر:** [youssef-alhyan.github.io/Nour Al Qouloub](https://youssef-alhyan.github.io/Nour Al Qouloub/)
+> 📦 **تطبيق أندرويد (APK):** [تنزيل التطبيق](https://github.com/youssef-alhyan/Nour Al Qouloub/releases/download/v1.0.0/app-debug.apk)_.
 - **محلياً:** استنسخ المستودع وشغّله بنفسك (مطلوب للصوت في وضع أوفلاين).
 
 
